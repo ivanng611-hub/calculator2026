@@ -48,7 +48,7 @@ If we update this Privacy Policy, we will post the updated version here. Continu
 If you have any questions about this Privacy Policy, please contact us at:
 - **Email**: ivanng611@gmail.com
 - **App Name**: Offline Scientific Calculator
-- **Package Name**: com.example.offlinecalc
+- **Package Name**: com.offlinecalc.apk
 
 ---
 
